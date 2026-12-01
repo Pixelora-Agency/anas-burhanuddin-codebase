@@ -28,6 +28,7 @@
     {
       "binding": "HYPERDRIVE",
       "id": "e6b44507fe0b4ac7ba76e7d5ac038a66",
+      "localConnectionString": "postgres://user:pass@localhost:5432/db",
     },
   ],
 }
