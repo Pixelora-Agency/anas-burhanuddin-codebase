@@ -57,7 +57,7 @@ const Header = ({ active, profileData, isLoading }: data) => {
     <div className="flex justify-between items-center self-stretch z-1000">
       {/* Logo */}
       <div className="flex gap-2 items-center cursor-pointer select-none">
-        <SvgImg size={5} src="/Image/logo.svg" alt="Anas Burhanuddin Logo" />
+        <SvgImg size={5} src="/Image/Logo.svg" alt="Anas Burhanuddin Logo" />
         <p className="text-2xl font-medium tracking-min-4">Anas Burhanuddin</p>
       </div>
       {/* Navbar */}

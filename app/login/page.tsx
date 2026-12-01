@@ -57,7 +57,7 @@ const page = () => {
           <div className="flex gap-1 items-center cursor-pointer select-none">
             <SvgImg
               size={6}
-              src="/Image/logo.svg"
+              src="/Image/Logo.svg"
               alt="Anas Burhanuddin Logo"
             />
             <p className="text-2xl font-medium tracking-min-4 text-text">

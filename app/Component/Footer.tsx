@@ -11,7 +11,7 @@ const Footer = () => {
       <div className="flex gap-24 justify-center">
         {/* logo */}
         <div className="flex select-none">
-          <SvgImg size={14} src="/Image/logo.svg" alt="Anas Burhanuddin Logo" />
+          <SvgImg size={14} src="/Image/Logo.svg" alt="Anas Burhanuddin Logo" />
         </div>
         {/* text */}
         <div className="flex flex-col items-center">
