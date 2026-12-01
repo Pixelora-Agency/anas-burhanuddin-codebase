@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "main": ".open-next/worker.js",
-  "name": "website",
+  "name": "anas-burhanuddin-codebase",
   "compatibility_date": "2026-10-26",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
@@ -11,7 +11,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "website",
+      "service": "anas-burhanuddin-codebase",
     },
   ],
   "images": {
@@ -27,8 +27,7 @@
   "hyperdrive": [
     {
       "binding": "HYPERDRIVE",
-      "id": "51add98e337343a3be6b72c82c626589",
-      "localConnectionString": "postgres://user:pass@localhost:5432/db",
+      "id": "e6b44507fe0b4ac7ba76e7d5ac038a66",
     },
   ],
 }
