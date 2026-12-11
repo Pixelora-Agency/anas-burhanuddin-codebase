@@ -22,7 +22,7 @@
     "SMTP_PORT": "465",
     "SMTP_SECURE": "true",
     "SMTP_USER": "mrahajay@gmail.com",
-    "WEBSITE_URL": "https://anas.burhanuddin.workers.dev/",
+    "WEBSITE_URL":  "https://anas-burhanuddin-codebase.pixeloracorp.workers.dev/",
   },
   "hyperdrive": [
     {
