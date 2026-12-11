@@ -11,7 +11,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "anas-burhanuddin-website",
+      "service": "anas-burhanuddin-codebase",
     },
   ],
   "images": {
