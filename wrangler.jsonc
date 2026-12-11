@@ -11,7 +11,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "anas-burhanuddin-base",
+      "service": "anas-burhanuddin-codebase",
     },
   ],
   "images": {
@@ -22,7 +22,7 @@
     "SMTP_PORT": "465",
     "SMTP_SECURE": "true",
     "SMTP_USER": "mrahajay@gmail.com",
-    "WEBSITE_URL": "https://anas.burhanuddin.base.workers.dev/",
+    "WEBSITE_URL": "https://anas.burhanuddin.workers.dev/",
   },
   "hyperdrive": [
     {
