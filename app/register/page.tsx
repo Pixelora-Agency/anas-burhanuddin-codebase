@@ -377,10 +377,16 @@ const page = () => {
               <div className="h-px flex-1 bg-black/20"></div>
             </div>
             <div className="flex w-full gap-5 py-[15px]">
-              <button className="w-full gap-[10px] flex items-center justify-center text-xl font-medium tracking-[-0.4px] text-text rounded-xl px-5 py-2.5 bg-white border border-[#DAE0DA] shadow-xs hover:bg-slate-200/50 hover:scale-101 transition-all duration-300 cursor-pointer select-none">
-                <SvgImg src="/Icon/google.svg" size={1.6} alt="Google icon" />
-                <span>Google</span>
-              </button>
+              <button
+                              type="button"
+                                onClick={() => {
+                                    window.location.href = "/api/google";
+                                }}
+                                className="w-full gap-[10px] flex items-center justify-center text-xl font-medium tracking-[-0.4px] text-text rounded-xl px-5 py-2.5 bg-white border border-[#DAE0DA] shadow-xs hover:bg-slate-200/50 hover:scale-101 transition-all duration-300 cursor-pointer select-none"
+                                >
+                              <SvgImg src="/Icon/google.svg" size={1.6} alt="Google icon" />
+                            <span>Google</span>
+                          </button>
             </div>
             <div className="flex w-full justify-center mt-5">
               <p className="text-md font-medium text-text text-center leading-[120%] tracking-[-0.32px]">

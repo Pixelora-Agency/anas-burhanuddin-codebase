@@ -1,7 +1,7 @@
 "use client";
 import { useDictionary } from "@/provider/useDictionary";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import NavMenu from "./NavMenu";
 import Select from "./Select";
 import SvgImg from "./SvgImg";
@@ -40,13 +40,13 @@ const Header = ({ active, profileData, isLoading }: data) => {
     return null;
   };
 
-  useEffect(() => {
-    const getProfile = sessionStorage.getItem("profile");
-    if (!getProfile) {
-      sessionStorage.clear();
-      return;
-    }
-  }, []);
+  // useEffect(() => {
+  //   const getProfile = sessionStorage.getItem("profile");
+  //   if (!getProfile) {
+  //     sessionStorage.clear();
+  //     return;
+  //   }
+  // }, []);
 
   const handleSelected = (value: number) => {
     setIsSelect(value);
